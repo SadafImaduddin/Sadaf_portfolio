@@ -1,16 +1,16 @@
 
 
 const projects = [
-    {
-        img: 'a.JPG',
-        link: 'https://weather9api.netlify.app/'
-    },
 
     {
         img: 'b.JPG',
         link: 'https://quizcapital.netlify.app/'
     },
-
+    
+    {
+        img: 'a.JPG',
+        link: 'https://weather9api.netlify.app/'
+    },
     {
         img: 'c.JPG',
         link: 'https://project2slides.netlify.app/'
